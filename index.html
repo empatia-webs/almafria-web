@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<title>Alma Fría Paletas Artesanales</title>
+<meta name="claude:search" content="Web de una marca de paletas artesanales en Miraflores, Lima. Una paleta 3D gira con el scroll, cambia de sabor y se baña en chocolate. Permite armar un pedido y enviarlo por WhatsApp. Colores coral, rosado y mango, con letras grandes y fotos del producto.">
+<meta name="description" content="Paletas artesanales en Miraflores. Elige las tuyas y pídelas por WhatsApp.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#EE5530">
+<meta property="og:title" content="Alma Fría, paletas artesanales">
+<meta property="og:description" content="Elige las tuyas y pídelas por WhatsApp. Calle Esperanza 313, Miraflores.">
+<meta property="og:image" content="https://empatia-webs.github.io/almafria-web/img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://empatia-webs.github.io/almafria-web/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.png">
+<link rel="preload" href="fonts/dela.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+<script>
+// La carga solo aparece si hay JavaScript y se entra por la portada. Pase lo que pase, a los 16 s se abre.
+if (!location.hash || location.hash === '#inicio') { document.documentElement.classList.add('cargando'); setTimeout(() => document.documentElement.classList.remove('cargando'), 16000); }
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="media"><path d="M0 566H1136V960H0z"/></clipPath>
+<symbol id="carrito" viewBox="40 70 1040 830"><g fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<ellipse class="sombra" cx="580" cy="850" rx="290" ry="42"/>
+<g clip-path="url(#media)"><circle class="papel" cx="450" cy="588" r="218"/><circle cx="450" cy="588" r="186"/><g class="rayos"><circle class="nada" cx="450" cy="588" r="186"/><path stroke-width="25" stroke-linecap="butt" d="M450 588L450 402M450 588L582 456M450 588L636 588M450 588L582 720M450 588L450 774M450 588L318 720M450 588L264 588M450 588L318 456"/><circle class="lleno" cx="450" cy="588" r="34"/></g></g>
+<g class="cuerpo"><path class="papel" d="M158 505C168 330 290 197 400 197H465L760 190C800 192 835 215 835 250V565H152C116 565 116 508 152 508z" stroke="none"/>
+<path d="M158 500C168 330 290 197 400 197H465M292 488C330 370 420 305 490 303L808 293M760 190C800 192 835 215 835 250V365M495 565H152C116 565 116 508 152 508H380"/>
+<path class="papel" d="M503 154L712 150C768 152 768 208 722 212L503 238C452 238 452 156 503 154z"/><path d="M497 189L728 180"/>
+<path d="M868 222V258Q868 280 845 280M890 212V278Q890 306 845 306M906 202C934 290 926 350 890 412"/>
+<path stroke-width="30" d="M862 200L1020 128"/><path stroke-width="24" d="M730 94L806 168"/><path d="M796 110L818 168M824 110V166M846 184L890 150"/></g>
+<g><circle class="papel" cx="718" cy="588" r="222"/><circle cx="718" cy="588" r="188"/><g class="rayos"><circle class="nada" cx="718" cy="588" r="188"/><path stroke-width="25" stroke-linecap="butt" d="M718 588L718 400M718 588L851 455M718 588L906 588M718 588L851 721M718 588L718 776M718 588L585 721M718 588L530 588M718 588L585 455"/><circle class="lleno" cx="718" cy="588" r="34"/></g></g>
+<g class="aire"><path stroke-width="18" d="M112 428C56 470 60 592 198 602M150 630Q192 634 203 668"/>
+<path class="lleno" d="M925 432Q940 414 956 432Q1030 520 966 638Q986 520 925 432z"/><path d="M1022 548Q1015 610 952 662M987 650Q1010 632 1042 642M940 720Q985 658 1038 680Q1062 718 1002 738"/></g>
+</g></symbol></defs></svg>
+<div class="carga" id="carga" role="progressbar" aria-label="Cargando la web" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+  <i class="logo" aria-hidden="true"></i>
+  <p class="carga-num" aria-hidden="true"><b id="carga-n">0</b>%</p>
+  <p class="carga-txt" aria-hidden="true">Trayendo tus paletas</p>
+  <div class="piso" id="piso"></div>
+  <svg class="carga-carrito" id="carga-carrito" aria-hidden="true"><use href="#carrito"/></svg>
+</div>
+<a class="salta" href="#pedido">Ir al pedido</a>
+
+<header class="barra">
+  <a class="logo" href="#inicio" aria-label="Alma Fría, inicio"></a>
+  <a class="ir-pedido" href="#pedido">Pedir <b id="cuenta" hidden></b></a>
+</header>
+
+<main>
+<section class="viaje" id="inicio" aria-label="Nuestras paletas">
+  <div class="escena" id="escena">
+    <div class="fondos" id="fondos" aria-hidden="true"></div>
+    <div class="titulos" id="titulos">
+      <div class="paso portada" data-p="0"><h1>Alma fría,<br>corazón<br>de fruta.</h1></div>
+    </div>
+    <img class="espera" id="espera" src="img/paleta.webp" alt="Paleta de fruta con una rodaja de kiwi" hidden>
+    <canvas id="lienzo" aria-label="Paleta en 3D. Arrástrala para girarla." role="img"></canvas>
+    <div class="frente" id="frente">
+      <div class="paso pie-portada" data-p="0">
+        <p id="aviso"></p>
+        <div class="botones"><a class="boton lleno" href="#pedido">Armar mi pedido</a><a class="boton" href="#local">Cómo llegar</a></div>
+      </div>
+    </div>
+    <nav class="sabores" id="chapas" aria-label="Sabores"></nav>
+  </div>
+</section>
+
+<section class="fotos" aria-labelledby="t-fotos">
+  <div class="foto-grande">
+    <img src="img/barquillos.jpg" width="930" height="1262" loading="lazy" alt="Cuatro conos de distintos sabores sobre fondo naranja">
+    <h2 id="t-fotos">También viene en cono. Y en vaso.</h2>
+  </div>
+  <div class="tira" tabindex="0" aria-label="Fotos de los helados">
+    <img src="img/vasos.jpg" width="908" height="1023" loading="lazy" alt="Vasos de Alma Fría llenos de helado sobre el mostrador">
+    <img src="img/alas.jpg" width="659" height="748" loading="lazy" alt="Paletas y un vaso de helado sobre una tabla, frente a unas alas doradas">
+    <img src="img/cerca.jpg" width="897" height="1290" loading="lazy" alt="Helado amarillo derritiéndose sobre un cono">
+  </div>
+</section>
+
+<section class="local" id="local" aria-labelledby="t-local">
+  <div class="pista" aria-hidden="true"><svg class="carrito" id="carrito-local"><use href="#carrito"/></svg></div>
+  <h2 id="t-local"></h2>
+  <div class="datos-local">
+    <p class="cuando" id="cuando"></p>
+    <p class="donde" id="donde"></p>
+    <a class="boton lleno" id="mapa" href="#">Cómo llegar</a>
+  </div>
+</section>
+
+<section class="insta" id="instagram" aria-labelledby="t-insta">
+  <div class="cab-insta">
+    <h2 id="t-insta">Recién salido de Instagram</h2>
+    <a class="boton lleno" id="seguir" target="_blank" rel="noopener"></a>
+  </div>
+  <ul class="posts" id="posts" tabindex="0" aria-label="Últimas publicaciones"></ul>
+  <p class="nota" id="nota-insta">Prueba con publicaciones reales de la cuenta. Al conectarla, esta sección se actualiza sola.</p>
+</section>
+
+<section class="pedido" id="pedido" aria-labelledby="t-pedido">
+  <div class="cab-pedido">
+    <h2 id="t-pedido">Arma tu pedido</h2>
+    <p>Elige cuántas quieres. Se abre WhatsApp con el mensaje escrito y ahí te confirman precio y entrega.</p>
+  </div>
+  <ul class="lista" id="lista"></ul>
+  <div class="resumen">
+    <p id="resumen" aria-live="polite"></p>
+    <a class="boton lleno grande" id="enviar" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+  </div>
+  <p class="nota">Nombres de muestra: se cambian por los de la carta.</p>
+</section>
+
+<section class="club" id="club" aria-labelledby="t-club">
+  <div class="cab-club">
+    <h2 id="t-club">Club Alma&nbsp;Fría</h2>
+    <p>Entérate antes que nadie de los sabores nuevos. Y si nos dices tu cumpleaños, ese día te saludamos.</p>
+    <p class="nota">Nombre y beneficios de muestra: los define la marca.</p>
+  </div>
+  <form class="ficha" id="ficha" novalidate>
+    <label for="c-nombre">Tu nombre</label>
+    <input id="c-nombre" name="nombre" autocomplete="given-name" maxlength="60" required>
+    <p class="error" id="e-nombre" hidden>Escribe tu nombre.</p>
+    <label for="c-cel">Tu WhatsApp</label>
+    <input id="c-cel" name="celular" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="999 999 999" maxlength="15" required>
+    <p class="error" id="e-cel" hidden>Escribe los 9 dígitos de tu celular. Empieza con 9.</p>
+    <fieldset class="cumple"><legend>Tu cumpleaños (opcional)</legend>
+      <select id="c-dia" aria-label="Día"><option value="">Día</option></select>
+      <select id="c-mes" aria-label="Mes"><option value="">Mes</option></select>
+    </fieldset>
+    <fieldset class="favo"><legend>Tu favorita</legend><div id="c-favo"></div></fieldset>
+    <label class="acepto"><input id="c-acepto" type="checkbox" required><span>Soy mayor de edad y acepto que Alma Fría guarde estos datos para escribirme. Puedo pedir que los borren cuando quiera.</span></label>
+    <p class="error" id="e-acepto" hidden>Marca la casilla para poder inscribirte.</p>
+    <button class="boton lleno grande" type="submit">Unirme al club</button>
+  </form>
+  <div class="ficha listo" id="listo" hidden tabindex="-1">
+    <h3 id="listo-t"></h3><p id="listo-p"></p>
+    <a class="boton lleno grande" id="listo-wa" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+    <button class="boton" type="button" id="corregir">Corregir mis datos</button>
+  </div>
+</section>
+</main>
+
+<footer>
+  <i class="logo-grande" role="img" aria-label="Alma Fría"></i>
+  <div class="pie">
+    <p>Paletas artesanales</p>
+    <p><a id="ig" target="_blank" rel="noopener">Instagram</a><a id="wa" target="_blank" rel="noopener"></a></p>
+    <p>Paletas en 3D: render referencial. Propuesta de EmpatIA.</p>
+  </div>
+</footer>
+<script type="module" src="web.js"></script>
+</body>
+</html>
