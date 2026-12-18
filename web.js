@@ -16,8 +16,8 @@ const carga = (() => {
   try { repetida = sessionStorage.getItem('almafria-vista'); sessionStorage.setItem('almafria-vista', '1'); } catch { }
   const minimo = quieto ? .2 : repetida ? .7 : 1.9, carrito = $('#carga-carrito'), piso = $('#piso');
   const paso = t => {
-    const dt = Math.min(.05, (t - antes) / 1000); antes = t;
-    va = Math.min(meta, va + Math.min((meta - va) * dt * 7 + dt * .05, dt / minimo));
+    const dt = Math.min(.25, (t - antes) / 1000); antes = t; // en equipos lentos no alarga la espera
+    va = Math.min(meta, va + Math.min((meta - va) * Math.min(1, dt * 7) + dt * .05, dt / minimo));
     const n = Math.round(va * 100); $('#carga-n').textContent = n; caja.setAttribute('aria-valuenow', n);
     const cw = carrito.clientWidth, x = va < .92 ? -cw * .4 + va / .92 * (innerWidth - cw * .6) : innerWidth - cw + (va - .92) / .08 * cw * 1.05; // espera en la orilla y sale al completar
     piso.style.transform = `scaleX(${clamp((x + cw * .56) / innerWidth)})`;
